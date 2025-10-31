@@ -1,0 +1,13 @@
+﻿@{
+ ViewBag.Title = "Dashboard - Deportista";
+}
+
+<h2>Panel Deportista</h2>
+<p>Bienvenido, @Session["userCodigo"]</p>
+
+<ul>
+ <li><a href="#">Mis eventos</a></li>
+ <li><a href="#">Mis resultados</a></li>
+</ul>
+
+<p><a href="@Url.Action("Logout", "Home")" class="btn btn-secondary">Cerrar sesión</a></p>

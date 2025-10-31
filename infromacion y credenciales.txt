@@ -1,0 +1,99 @@
+roles 
+
+Administrador (gente de obun)
+Docente_facultad      (docente encargado  por facultad) 
+Estudiante_facultad    (estudiante encargado  por facultad) 
+Docente_deporte   (docente encargado de un deporte en specifico)
+Estudiante_deporte  (estudiante encargado de un deporte en specifico)
+
+-----------------------------
+tonces tenemos esas vistas 
+
+Dashboard_Admin.cshtml   PARA ROL Administrador (Supervisa todas las facultades y deportes.
+
+Revisa y aprueba las inscripciones finales (validadas por el decano).
+
+Anula o corrige inscripciones que no cumplan con las bases.
+
+Registra los resultados, sanciones y puntajes oficiales.
+
+Publica el ranking oficial.
+
+ Gestionar Fixture Deportivo**
+
+**Descripción corta:**
+Organizar y administrar los enfrentamientos oficiales de cada deporte.
+
+**Propósito en el sistema:**
+Permite registrar, editar y visualizar **qué equipos o facultades se enfrentan**, **cuándo**, **a qué hora** y **en qué lugar**, por disciplina deportiva.
+Corresponde al **detalle técnico del torneo**.
+
+**Acciones específicas:**
+
+* Crear partidos (equipo A vs equipo B).
+* Asignar fecha, hora y lugar.
+* Indicar fase (grupos, semifinal, final, etc.).
+* Asociar el evento al deporte correspondiente.
+* Editar o reprogramar enfrentamientos.
+* Consultar fixture por deporte y por fecha.
+
+
+## 📅 **2. Publicar Cronograma General**
+
+**Descripción corta:**
+Mostrar públicamente el calendario consolidado de todas las actividades deportivas e institucionales del evento.
+
+**Propósito en el sistema:**
+Permite al Administrador **publicar y actualizar el calendario completo**, que incluye:
+
+* Fixtures de todos los deportes.
+* Ceremonias (inauguración, clausura).
+* Reuniones técnicas, premiaciones y otros actos oficiales.
+
+**Acciones específicas:**
+
+* Unificar los fixtures de todos los deportes.
+* Agregar eventos institucionales generales.
+* Organizar todo por fecha y hora.
+* Publicar la versión oficial en la **landing principal** o sección de cronograma.
+* Permitir su descarga o impresión en formato PDF / Excel.
+
+
+
+ 
+Dashboard_EncargadoFacultad.cshtml PARA ROLES  Docente_Facultad Y Estudiante_Facultad (tienen acceso a como van las inscripciones de todos los deportes (mas que anda para corroborar que tedo vaya bien y que se cumplan las bases en la aprte de inscripción, cuando yas e tiene todo lsas las isncripcones lsitas el docente facultad es el que envia todas esas icnripciones en un Excel con distintas epstañas (en se formato lo envia actualmente pero podemos mejroralo) lo envia al decano y el lo firma ya con esa firma que avala) recién madnan aal admin en ste caos la gente d eobun, y ya ellos revisan por ultima vez si todo cuadra con las abses de isncipcion y se inscriben formalmente. pero si hay algo que van contra, se anula la participación del deporte para esa facultad. sin objeción alguna.  )
+
+
+
+
+Dashboard_EncargadoDeporte.cshtml PARA ROLES Docente_Deporte Y Estudiante_Deporte   (encargados mas que nada de reclutar y rellenar el formato de indcripcion del deporte ne especifico) (podemos hacer algun campo de reclutamiento algo llamativo)
+
+
+
+
+
+Dashboard_Deportista.cshtml   Estudiante (que se convierte en Deportista) -- aqui me refiero a que como ya tenemos ladnuing principal con la parte comercial del evento para hacerlo llamativo a los estudiantes. , habra un login para los interesados ahi se registran pero seguiran siendo rol estudiante , ahi podra ver de todas las convocatorias de rpeseleccion para el deporte al que queira participar y ya depsues de pasar esa fase de rpeseleccion. recien se convertiria en deportista el cual sera ingresado en la inscripcion.
+
+
+
+------------------------
+credenciales (de FADE -actualmetne solo hay estos usaurios)
+
+Administrador
+código
+2021070030         123
+
+
+Docente_Facultad
+2021000000        123123
+
+ Estudiante_Facultad 
+2021000001         123123
+
+ Docente_Deporte 
+2021000002        123123
+
+ Estudiante_Deporte 
+2021000003        123123
+
+

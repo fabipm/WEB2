@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\dashboard_encargadofacultad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\dashboard_encargadofacultad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\models\\modeloweb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\models\\modeloweb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\dashboard_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\dashboard_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\dashboard_encargadodeporte.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\dashboard_encargadodeporte.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|c:\\users\\usuario\\source\\repos\\olimpiadas_web\\olimpiadas_web\\views\\home\\dashboard_deportista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1E8F43AE-88A8-414A-BC15-D20BFE433C9F}|Olimpiadas_web\\Olimpiadas_web.csproj|solutionrelative:olimpiadas_web\\views\\home\\dashboard_deportista.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:40:48.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard_Admin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_Admin.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Dashboard_Admin.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_Admin.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Dashboard_Admin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:12:53.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:12:49.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "modeloWeb.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Models\\modeloWeb.cs",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Models\\modeloWeb.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Models\\modeloWeb.cs",
+              "RelativeToolTip": "Olimpiadas_web\\Models\\modeloWeb.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA4wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T07:30:33.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADEBAAAAAAAAAIAwwEcBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:09:34.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAswLgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:09:51.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard_EncargadoFacultad.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoFacultad.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoFacultad.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoFacultad.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoFacultad.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:12:56.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard_EncargadoDeporte.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoDeporte.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoDeporte.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoDeporte.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Dashboard_EncargadoDeporte.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:13:00.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dashboard_Deportista.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_Deportista.cshtml",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Views\\Home\\Dashboard_Deportista.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Views\\Home\\Dashboard_Deportista.cshtml",
+              "RelativeToolTip": "Olimpiadas_web\\Views\\Home\\Dashboard_Deportista.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T08:13:04.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Olimpiadas_web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAIBZwHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:09:17.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Olimpiadas_web\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Olimpiadas_web\\Olimpiadas_web\\Global.asax.cs",
+              "RelativeToolTip": "Olimpiadas_web\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T08:00:19.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

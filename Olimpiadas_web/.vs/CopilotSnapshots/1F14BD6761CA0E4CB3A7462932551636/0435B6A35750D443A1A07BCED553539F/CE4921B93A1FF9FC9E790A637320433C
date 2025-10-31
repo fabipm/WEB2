@@ -1,0 +1,53 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.Mvc;
+using Olimpiadas_web.Models;
+
+namespace Olimpiadas_web.Controllers
+{
+    public class HomeController : Controller
+    {
+        private modeloWeb db = new modeloWeb();
+
+        public ActionResult Index()
+        {
+            var vm = new LandingViewModel
+            {
+                EventName = "XXI Olimpiadas Interfacultades UPT",
+                Edition = "2025",
+                DateRange = "Marzo - Abril2025",
+                ShortDescription = "Gestión centralizada de inscripciones, resultados y ranking por facultad.",
+                TopFacultades = db.Facultades.OrderByDescending(f => f.puntaje_total ??0).Take(5).ToList()
+            };
+
+            return View(vm);
+        }
+
+        public ActionResult About()
+        {
+            ViewBag.Message = "Your application description page.";
+
+            return View();
+        }
+
+        public ActionResult Contact()
+        {
+            ViewBag.Message = "Your contact page.";
+
+            return View();
+        }
+
+        public ActionResult Dashboard_Admin() { return View(); }
+        public ActionResult Dashboard_EncargadoFacultad() { return View(); }
+        public ActionResult Dashboard_EncargadoDeporte() { return View(); }
+        public ActionResult Dashboard_Deportista() { return View(); }
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing) db.Dispose();
+            base.Dispose(disposing);
+        }
+    }
+}

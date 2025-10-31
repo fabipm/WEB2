@@ -1,0 +1,13 @@
+﻿@{
+ ViewBag.Title = "Dashboard - Encargado Facultad";
+}
+
+<h2>Panel Encargado de Facultad</h2>
+<p>Bienvenido, @Session["userCodigo"]</p>
+
+<ul>
+ <li><a href="#">Gestionar deportistas de la facultad</a></li>
+ <li><a href="#">Ver equipos</a></li>
+</ul>
+
+<p><a href="@Url.Action("Logout", "Home")" class="btn btn-secondary">Cerrar sesión</a></p>

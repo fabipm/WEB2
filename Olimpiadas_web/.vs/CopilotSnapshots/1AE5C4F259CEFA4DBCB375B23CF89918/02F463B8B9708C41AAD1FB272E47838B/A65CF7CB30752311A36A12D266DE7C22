@@ -1,0 +1,120 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Olimpiadas UPT 2025</title>
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    <style>
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #0A245F 0%, #123565 50%, #1b4b7a 100%);
+        }
+
+        .footer-custom {
+            background: #1a1a2e;
+            color: white;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+            .nav-link:hover {
+                color: #ff6b6b !important;
+            }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Navbar Mejorado -->
+    <nav class="navbar navbar-expand-lg navbar-dark hero-gradient shadow">
+        <div class="container">
+            @Html.ActionLink("Olimpiadas UPT 2025", "Index", "Home", new { area = "" }, new { @class = "navbar-brand d-flex align-items-center" })
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        @Html.ActionLink("Inicio", "Index", "Home", new { area = "" }, new { @class = "nav-link active" })
+                    </li>
+                    <li class="nav-item">
+                        @Html.ActionLink("Deportes", "Index", "Deportes", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item">
+                        @Html.ActionLink("Calendario", "Index", "Eventos", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                    <li class="nav-item">
+                        @Html.ActionLink("Resultados", "Index", "Resultados", new { area = "" }, new { @class = "nav-link" })
+                    </li>
+                </ul>
+
+                <ul class="navbar-nav">
+                    @if (Session["userId"] != null)
+                    {
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-user-circle me-2"></i>
+                                @Session["userCodigo"]
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                <li><span class="dropdown-item-text small">@Session["userRoleName"]</span></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>@Html.ActionLink("Mi Perfil", "Perfil", "Usuario", null, new { @class = "dropdown-item" })</li>
+                                <li>@Html.ActionLink("Cerrar sesión", "Logout", "Home", null, new { @class = "dropdown-item text-danger" })</li>
+                            </ul>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            @Html.ActionLink("Iniciar Sesión", "Login", "Home", null, new { @class = "btn btn-outline-light btn-sm" })
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <main class="flex-grow-1">
+        @RenderBody()
+    </main>
+
+    <!-- Footer Mejorado -->
+    <footer class="footer-custom mt-auto py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Olimpiadas UPT 2025</h5>
+                    <p class="mb-0">La competencia deportiva universitaria más grande de la región</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">
+                        <i class="fas fa-map-marker-alt me-2"></i>Campus UPT
+                        <br>
+                        <i class="fas fa-calendar me-2"></i>Junio 2025
+                    </p>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="text-center">
+                <p class="mb-0">&copy; @DateTime.Now.Year - Universidad Privada de Tacna - Olimpiadas Interfacultades</p>
+            </div>
+        </div>
+    </footer>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

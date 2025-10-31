@@ -1,0 +1,14 @@
+@{
+ ViewBag.Title = "Dashboard - Administrador";
+}
+
+<h2>Panel de administrador</h2>
+<p>Bienvenido, @Session["userCodigo"]</p>
+
+<ul>
+ <li><a href="#">Gestionar usuarios</a></li>
+ <li><a href="#">Registrar puntajes</a></li>
+ <li><a href="#">Ver ranking general</a></li>
+</ul>
+
+<p><a href="@Url.Action("Logout", "Home")" class="btn btn-secondary">Cerrar sesión</a></p>

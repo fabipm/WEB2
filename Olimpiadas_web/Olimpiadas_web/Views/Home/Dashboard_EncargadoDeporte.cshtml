@@ -1,0 +1,13 @@
+@{
+ ViewBag.Title = "Dashboard - Encargado Deporte";
+}
+
+<h2>Panel Encargado de Deporte</h2>
+<p>Bienvenido, @Session["userCodigo"]</p>
+
+<ul>
+ <li><a href="#">Gestionar inscripciones por deporte</a></li>
+ <li><a href="#">Programar eventos</a></li>
+</ul>
+
+<p><a href="@Url.Action("Logout", "Home")" class="btn btn-secondary">Cerrar sesión</a></p>

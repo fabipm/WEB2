@@ -1,0 +1,143 @@
+﻿@using Olimpiadas_web.Models
+@{
+ ViewBag.Title = "Olimpiadas UPT2025";
+ int facultadesCount =0;
+ int deportesCount =0;
+ int inscritosCount =0;
+ try
+ {
+ using (var db = new modeloWeb())
+ {
+ facultadesCount = db.Facultades.Count();
+ deportesCount = db.Deportes.Count();
+ inscritosCount = db.Deportistas.Count();
+ }
+ }
+ catch { /* silencioso: si falla la BD se muestran ceros */ }
+}
+
+<style>
+ .hero {
+ background: linear-gradient(135deg, #0A245F0%, #12356550%, #1b4b7a100%);
+ color: #fff;
+ padding:80px0;
+ }
+ .hero .subtitle { color: rgba(255,255,255,0.9); }
+ .counter-card { background: #fff; color: #0A245F; border-radius:12px; padding:22px; box-shadow:08px24px rgba(10,36,95,0.12); }
+ .feature { background: #f8fbff; border-radius:10px; padding:18px; }
+ .cta-btn { background: #ff6b6b; border: none; }
+</style>
+
+<main>
+ <section class="hero">
+ <div class="container">
+ <div class="row align-items-center">
+ <div class="col-md-7">
+ <h1 class="display-4 fw-bold">Olimpiadas Interfacultades UPT2025</h1>
+ <p class="lead subtitle">Vive la experiencia deportiva universitaria más grande de la región. Compite, anima y celebra el talento de nuestras facultades.</p>
+ <p class="mb-4">Fechas: <strong>Junio2025</strong> · Lugar: <strong>Campus UPT</strong></p>
+ <p>
+ <a href="@Url.Action("Login","Home")" class="btn btn-lg btn-light me-2">Iniciar sesión</a>
+ <a href="#info" class="btn btn-outline-light btn-lg">Más información</a>
+ </p>
+ </div>
+ <div class="col-md-5 text-center d-none d-md-block">
+ <img src="/Content/images/olimpiadas-hero.png" alt="Olimpiadas" class="img-fluid" style="max-height:300px;" onerror="this.style.display='none'" />
+ </div>
+ </div>
+
+ <div class="row mt-5 justify-content-center">
+ <div class="col-10">
+ <div class="row g-3">
+ <div class="col-sm-4">
+ <div class="counter-card text-center">
+ <h2 class="mb-0">@facultadesCount</h2>
+ <small>Facultades</small>
+ </div>
+ </div>
+ <div class="col-sm-4">
+ <div class="counter-card text-center">
+ <h2 class="mb-0">@deportesCount</h2>
+ <small>Deportes</small>
+ </div>
+ </div>
+ <div class="col-sm-4">
+ <div class="counter-card text-center">
+ <h2 class="mb-0">@inscritosCount</h2>
+ <small>Deportistas inscritos</small>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <section id="info" class="py-5">
+ <div class="container">
+ <div class="row align-items-center">
+ <div class="col-md-6">
+ <h3>Sobre las Olimpiadas UPT</h3>
+ <p class="text-muted">Las Olimpiadas Interfacultades UPT son la celebración del talento, la disciplina y el trabajo en equipo. Durante una semana, nuestras facultades compiten en disciplinas colectivas e individuales con el objetivo de fomentar la identidad institucional y el fair play.</p>
+
+ <ul class="list-unstyled">
+ <li class="mb-2"><strong>Programación completa</strong> — Consulta calendarios por deporte y ubicación.</li>
+ <li class="mb-2"><strong>Resultados en tiempo real</strong> — Puntajes y ranking por facultad.</li>
+ <li class="mb-2"><strong>Acceso por roles</strong> — Paneles para administradores, encargados y deportistas.</li>
+ </ul>
+
+ <p><a href="#" class="btn cta-btn text-white">Ver cronograma</a></p>
+ </div>
+ <div class="col-md-6">
+ <div class="row g-3">
+ <div class="col-sm-6">
+ <div class="feature">
+ <h5>Inscripciones</h5>
+ <p class="small text-muted">Registra equipos y deportistas de tu facultad fácilmente.</p>
+ </div>
+ </div>
+ <div class="col-sm-6">
+ <div class="feature">
+ <h5>Eventos</h5>
+ <p class="small text-muted">Consulta sedes, horarios y categorías por deporte.</p>
+ </div>
+ </div>
+ <div class="col-sm-6">
+ <div class="feature">
+ <h5>Resultados</h5>
+ <p class="small text-muted">Accede a puntajes oficiales y ranking por facultad.</p>
+ </div>
+ </div>
+ <div class="col-sm-6">
+ <div class="feature">
+ <h5>Sanciones</h5>
+ <p class="small text-muted">Consulta registros disciplinarios y seguimiento.</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <hr class="my-5" />
+
+ <div class="row text-center">
+ <div class="col-md-3">
+ <h4 class="fw-bold">@facultadesCount</h4>
+ <p class="small text-muted">Facultades participantes</p>
+ </div>
+ <div class="col-md-3">
+ <h4 class="fw-bold">@deportesCount</h4>
+ <p class="small text-muted">Disciplinas</p>
+ </div>
+ <div class="col-md-3">
+ <h4 class="fw-bold">@inscritosCount</h4>
+ <p class="small text-muted">Deportistas</p>
+ </div>
+ <div class="col-md-3">
+ <h4 class="fw-bold">XX</h4>
+ <p class="small text-muted">Eventos programados</p>
+ </div>
+ </div>
+ </div>
+ </section>
+</main>

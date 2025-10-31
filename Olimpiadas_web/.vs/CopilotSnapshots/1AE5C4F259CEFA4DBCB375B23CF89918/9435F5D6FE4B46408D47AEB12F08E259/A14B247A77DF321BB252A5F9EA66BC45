@@ -1,0 +1,185 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta charset="utf-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>@ViewBag.Title - Olimpiadas UPT2025</title>
+ @Styles.Render("~/Content/css")
+ @Scripts.Render("~/bundles/modernizr")
+
+ <!-- Google Fonts & Third-party CSS -->
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+ <style>
+ :root{
+ --upt-blue: #0A245F;
+ --upt-blue-2: #123565;
+ --accent: #ff6b6b;
+ --card-bg: #ffffff;
+ --muted: #6c757d;
+ font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+ }
+
+ .navbar-brand {
+ font-weight:700;
+ font-size:1.4rem;
+ letter-spacing:0.2px;
+ }
+
+ .hero-gradient {
+ background: linear-gradient(135deg, var(--upt-blue)0%, var(--upt-blue-2)60%);
+ }
+
+ /* Footer: light, institutional and high contrast */
+ .footer-custom {
+ background: #f8fbff; /* light blue/white */
+ color: var(--upt-blue);
+ border-top:1px solid rgba(10,36,95,0.06);
+ }
+ .footer-custom a { color: var(--upt-blue); }
+ .footer-custom a:hover { color: var(--accent); }
+
+ .nav-link {
+ font-weight:500;
+ transition: color0.25s ease, transform0.2s ease;
+ }
+
+ .nav-link:hover {
+ color: var(--accent) !important;
+ transform: translateY(-1px);
+ }
+
+ .btn-upt {
+ background: var(--accent);
+ color: #fff;
+ border-radius:10px;
+ padding:0.55rem1rem;
+ box-shadow:06px18px rgba(10,36,95,0.12);
+ transition: transform0.18s ease, box-shadow0.18s ease;
+ }
+
+ .btn-upt:hover {
+ transform: translateY(-3px);
+ box-shadow:010px22px rgba(10,36,95,0.14);
+ }
+
+ .card-soft {
+ background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(248,252,255,0.9));
+ border-radius:12px;
+ box-shadow:08px20px rgba(10,36,95,0.06);
+ border: none;
+ }
+
+ /* small utility for subtle glass overlay used by hero */
+ .glass {
+ background: rgba(255,255,255,0.04);
+ backdrop-filter: blur(6px);
+ border-radius:12px;
+ padding:1rem;
+ }
+
+ /* responsive container spacing */
+ main { padding-top:1.25rem; }
+ </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+ <!-- Navbar Mejorado -->
+ <nav class="navbar navbar-expand-lg navbar-dark hero-gradient shadow-sm">
+ <div class="container">
+ @Html.ActionLink("Olimpiadas UPT2025", "Index", "Home", new { area = "" }, new { @class = "navbar-brand d-flex align-items-center" })
+
+ <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+ <span class="navbar-toggler-icon"></span>
+ </button>
+
+ <div class="collapse navbar-collapse" id="navbarContent">
+ <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+ <li class="nav-item">
+ @Html.ActionLink("Inicio", "Index", "Home", new { area = "" }, new { @class = "nav-link active text-white" })
+ </li>
+ <li class="nav-item">
+ @Html.ActionLink("Deportes", "Index", "Deportes", new { area = "" }, new { @class = "nav-link text-white" })
+ </li>
+ <li class="nav-item">
+ @Html.ActionLink("Calendario", "Index", "Eventos", new { area = "" }, new { @class = "nav-link text-white" })
+ </li>
+ <li class="nav-item">
+ @Html.ActionLink("Resultados", "Index", "Resultados", new { area = "" }, new { @class = "nav-link text-white" })
+ </li>
+ </ul>
+
+ <ul class="navbar-nav">
+ @if (Session["userId"] != null)
+ {
+ <li class="nav-item dropdown">
+ <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" role="button" data-bs-toggle="dropdown">
+ <i class="fas fa-user-circle me-2"></i>
+ @Session["userCodigo"]
+ </a>
+ <ul class="dropdown-menu dropdown-menu-end">
+ <li><span class="dropdown-item-text small">@Session["userRoleName"]</span></li>
+ <li><hr class="dropdown-divider"></li>
+ <li>@Html.ActionLink("Mi Perfil", "Perfil", "Usuario", null, new { @class = "dropdown-item" })</li>
+ <li>@Html.ActionLink("Cerrar sesión", "Logout", "Home", null, new { @class = "dropdown-item text-danger" })</li>
+ </ul>
+ </li>
+ }
+ else
+ {
+ <li class="nav-item">
+ @Html.ActionLink("Iniciar Sesión", "Login", "Home", null, new { @class = "btn btn-outline-light btn-sm" })
+ </li>
+ }
+ </ul>
+ </div>
+ </div>
+ </nav>
+
+ <!-- Contenido Principal -->
+ <main class="flex-grow-1">
+ @RenderBody()
+ </main>
+
+ <!-- Footer Mejorado -->
+ <footer class="footer-custom mt-auto py-4">
+ <div class="container">
+ <div class="row align-items-center">
+ <div class="col-md-6">
+ <h5 class="mb-1">Olimpiadas UPT2025</h5>
+ <p class="mb-0 small text-muted">La competencia deportiva universitaria más grande de la región</p>
+ <div class="mt-3">
+ <a href="#" class="text-decoration-none me-3"><i class="fab fa-facebook fa-lg"></i></a>
+ <a href="#" class="text-decoration-none me-3"><i class="fab fa-instagram fa-lg"></i></a>
+ <a href="#" class="text-decoration-none"><i class="fab fa-twitter fa-lg"></i></a>
+ </div>
+ </div>
+ <div class="col-md-6 text-md-end">
+ <p class="mb-0 small text-muted">
+ <i class="fas fa-map-marker-alt me-2"></i>Campus UPT · <i class="fas fa-calendar me-2"></i>Junio2025
+ </p>
+ </div>
+ </div>
+ <hr class="my-3" />
+ <div class="text-center small">
+ <p class="mb-0">&copy; @DateTime.Now.Year - Universidad Privada de Tacna - Olimpiadas Interfacultades</p>
+ </div>
+ </div>
+ </footer>
+
+ @Scripts.Render("~/bundles/jquery")
+ @Scripts.Render("~/bundles/bootstrap")
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+ <script>
+ AOS.init({
+ duration:700,
+ once: true,
+ easing: 'ease-out-cubic'
+ });
+ </script>
+ @RenderSection("scripts", required: false)
+</body>
+</html>

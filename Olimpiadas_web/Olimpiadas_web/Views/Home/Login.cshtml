@@ -1,0 +1,25 @@
+@{
+ ViewBag.Title = "Login";
+}
+
+<h2>Acceso al sistema</h2>
+
+@if(ViewBag.Error != null){
+ <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+@using (Html.BeginForm("Login", "Home", FormMethod.Post))
+{
+ @Html.AntiForgeryToken()
+ <div class="mb-3">
+ <label for="codigo" class="form-label">Código</label>
+ <input type="text" name="codigo" id="codigo" class="form-control" />
+ </div>
+ <div class="mb-3">
+ <label for="contrasena" class="form-label">Contraseña</label>
+ <input type="password" name="contrasena" id="contrasena" class="form-control" />
+ </div>
+ <button type="submit" class="btn btn-primary">Ingresar</button>
+}
+
+<p><a href="@Url.Action("Index", "Home")">Volver a la página principal</a></p>
